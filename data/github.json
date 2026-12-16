@@ -7,7 +7,7 @@
   "since": "2018"
  },
  "contributions": {
-  "total_last_year": 2608,
+  "total_last_year": 2695,
   "days": [
    {
     "date": "2025-12-14",
@@ -1797,12 +1797,12 @@
    {
     "date": "2026-12-06",
     "level": 1,
-    "count": 1
+    "count": 3
    },
    {
     "date": "2026-12-07",
     "level": 1,
-    "count": 19
+    "count": 20
    },
    {
     "date": "2026-12-08",
@@ -1846,25 +1846,25 @@
    },
    {
     "date": "2026-12-16",
-    "level": 1,
-    "count": 1
+    "level": 3,
+    "count": 85
    }
   ]
  },
  "own_repos": {
+  "recscse/portfolio": {
+   "url": "https://github.com/recscse/portfolio",
+   "stars": 0,
+   "pushed_at": "2026-12-16",
+   "description": "personal portfolio",
+   "language": "HTML"
+  },
   "recscse/codive": {
    "url": "https://github.com/recscse/codive",
    "stars": 0,
    "pushed_at": "2026-12-15",
    "description": "⚡ Local-first AST context engine & Model Context Protocol (MCP) server for Claude Code, Cursor, Windsurf, & Antigravity. Cuts token costs by 80% with SQLite WAL & code symbol graphs.",
    "language": "Go"
-  },
-  "recscse/portfolio": {
-   "url": "https://github.com/recscse/portfolio",
-   "stars": 0,
-   "pushed_at": "2026-12-14",
-   "description": "personal portfolio",
-   "language": "HTML"
   },
   "recscse/jarvis-personal-ai": {
    "url": "https://github.com/recscse/jarvis-personal-ai",
