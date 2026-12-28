@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27",
+ "generated_at": "2026-12-28",
  "user": "recscse",
  "profile": {
   "public_repos": 125,
@@ -7,7 +7,7 @@
   "since": "2018"
  },
  "contributions": {
-  "total_last_year": 3038,
+  "total_last_year": 3132,
   "days": [
    {
     "date": "2025-12-28",
@@ -1826,51 +1826,56 @@
    },
    {
     "date": "2026-12-26",
-    "level": 3,
-    "count": 89
+    "level": 4,
+    "count": 116
    },
    {
     "date": "2026-12-27",
     "level": 1,
-    "count": 5
+    "count": 12
+   },
+   {
+    "date": "2026-12-28",
+    "level": 2,
+    "count": 71
    }
   ]
  },
  "own_repos": {
-  "recscse/clubcredits-launch-kit": {
-   "url": "https://github.com/recscse/clubcredits-launch-kit",
-   "stars": 0,
-   "pushed_at": "2026-12-27",
-   "description": "Promotional videos, Play Store graphics, A4 QR court poster, and cost-split calculator for ClubCredits",
-   "language": "HTML"
-  },
-  "recscse/chess-mind": {
-   "url": "https://github.com/recscse/chess-mind",
-   "stars": 0,
-   "pushed_at": "2026-12-26",
-   "description": "",
-   "language": "Python"
-  },
-  "recscse/portfolio": {
-   "url": "https://github.com/recscse/portfolio",
-   "stars": 0,
-   "pushed_at": "2026-12-26",
-   "description": "personal portfolio",
-   "language": "HTML"
-  },
   "recscse/codive": {
    "url": "https://github.com/recscse/codive",
    "stars": 0,
-   "pushed_at": "2026-12-22",
+   "pushed_at": "2026-12-28",
    "description": "Local code index for AI coding agents. Your agent gets file outlines, single definitions, callers, blast radius and the tests to run, instead of whole files. Go and Java call graphs, Spring Boot aware",
    "language": "Go"
   },
   "recscse/jarvis-personal-ai": {
    "url": "https://github.com/recscse/jarvis-personal-ai",
    "stars": 0,
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-28",
    "description": "",
    "language": "Kotlin"
+  },
+  "recscse/chess-mind": {
+   "url": "https://github.com/recscse/chess-mind",
+   "stars": 0,
+   "pushed_at": "2026-12-28",
+   "description": "",
+   "language": "Python"
+  },
+  "recscse/portfolio": {
+   "url": "https://github.com/recscse/portfolio",
+   "stars": 0,
+   "pushed_at": "2026-12-27",
+   "description": "personal portfolio",
+   "language": "HTML"
+  },
+  "recscse/clubcredits-launch-kit": {
+   "url": "https://github.com/recscse/clubcredits-launch-kit",
+   "stars": 0,
+   "pushed_at": "2026-12-27",
+   "description": "Promotional videos, Play Store graphics, A4 QR court poster, and cost-split calculator for ClubCredits",
+   "language": "HTML"
   },
   "recscse/dram-studio": {
    "url": "https://github.com/recscse/dram-studio",
@@ -2236,18 +2241,18 @@
    "language": "Go",
    "description": "Local code index for AI coding agents. Your agent gets file outlines, single definitions, callers, blast radius and the tests to run, instead of whole files. Go and Java call graphs, Spring Boot aware",
    "stars": 0,
-   "pushed_at": "2026-12-22",
+   "pushed_at": "2026-12-28",
    "languages": {
-    "Go": 1129100,
-    "HTML": 253029,
-    "Python": 22489,
+    "Go": 1171058,
+    "HTML": 279414,
+    "Python": 22549,
     "PowerShell": 9551,
     "Shell": 7323,
     "CSS": 4132,
     "Batchfile": 1234,
     "Makefile": 1195
    },
-   "my_commits": 220
+   "my_commits": 229
   },
   {
    "full_name": "growthquantix/tradingbot",
